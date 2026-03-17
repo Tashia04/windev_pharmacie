@@ -1,0 +1,18 @@
+//MO000-001.TXT ANA00000 TO ANA00001
+Categories		NFI		nouveau fichier
+Fournisseurs		NFI		nouveau fichier
+Medicaments		NFI		nouveau fichier
+Stock		NFI		nouveau fichier
+Entrees_Stock		NFI		nouveau fichier
+Client		NFI		nouveau fichier
+Sorties_Stock		NFI		nouveau fichier
+Utilisateurs		NFI		nouveau fichier
+Contrainte_Medicaments_Categories		NWL	Medicaments (IDMedicaments) et Categories (IDMedicaments)	Nouvelle liaison entre les fichiers Medicaments (IDMedicaments) et Categories (IDMedicaments)
+Contrainte_Medicaments_Fournisseurs		NWL	Medicaments (IDMedicaments) et Fournisseurs (IDMedicaments)	Nouvelle liaison entre les fichiers Medicaments (IDMedicaments) et Fournisseurs (IDMedicaments)
+Contrainte_Medicaments_Stock		NWL	Medicaments (IDMedicaments) et Stock (IDMedicaments)	Nouvelle liaison entre les fichiers Medicaments (IDMedicaments) et Stock (IDMedicaments)
+Contrainte_Medicaments_Entrees_Stock		NWL	Entrees_Stock (IDEntrees_Stock) et Medicaments (IDEntrees_Stock)	Nouvelle liaison entre les fichiers Entrees_Stock (IDEntrees_Stock) et Medicaments (IDEntrees_Stock)
+Contrainte_Fournisseurs_Entrees_Stock		NWL	Entrees_Stock (IDEntrees_Stock) et Fournisseurs (IDEntrees_Stock)	Nouvelle liaison entre les fichiers Entrees_Stock (IDEntrees_Stock) et Fournisseurs (IDEntrees_Stock)
+Contrainte_Medicaments_Sorties_Stock		NWL	Sorties_Stock (IDSorties_Stock) et Medicaments (IDSorties_Stock)	Nouvelle liaison entre les fichiers Sorties_Stock (IDSorties_Stock) et Medicaments (IDSorties_Stock)
+Contrainte_Client_Sorties_Stock		NWL	Sorties_Stock (IDSorties_Stock) et Client (IDSorties_Stock)	Nouvelle liaison entre les fichiers Sorties_Stock (IDSorties_Stock) et Client (IDSorties_Stock)
+Contrainte_Utilisateurs_Entrees_Stock		NWL	Entrees_Stock (IDEntrees_Stock) et Utilisateurs (IDEntrees_Stock)	Nouvelle liaison entre les fichiers Entrees_Stock (IDEntrees_Stock) et Utilisateurs (IDEntrees_Stock)
+Contrainte_Utilisateurs_Sorties_Stock		NWL	Sorties_Stock (IDSorties_Stock) et Utilisateurs (IDSorties_Stock)	Nouvelle liaison entre les fichiers Sorties_Stock (IDSorties_Stock) et Utilisateurs (IDSorties_Stock)

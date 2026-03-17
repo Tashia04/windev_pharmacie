@@ -1,0 +1,8 @@
+;PCSoft - Hyper File V7.00 - REP V7.00
+;Do not edit. Please use specific tools.
+ANALYSISGUID=0	;Analysis GUID
+LOCALIZATION_UTF8=4703F59AAECA419A9616003F32EE363E	Categories	C:\Mes Projets\Gestion_Pharmacie\Exe\Categories.fic
+LOCALIZATION_UTF8=8EBAE0D8793F47F09E39EFF9AE07F2B8	Medicaments	C:\Mes Projets\Gestion_Pharmacie\Exe\Medicaments.fic
+LOCALIZATION_UTF8=4277911893F141B194D4E33C11C06594	Fournisseurs	C:\Mes Projets\Gestion_Pharmacie\Exe\Fournisseurs.fic
+LOCALIZATION_UTF8=F685F441B9294E6195E7AE7DF3C8F317	Entrees_Stock	C:\Mes Projets\Gestion_Pharmacie\Exe\Entrees_Stock.fic
+LOCALIZATION_UTF8=BAFA405AB3A64583B3BB6DB72EEE62B0	Sorties_Stock	C:\Mes Projets\Gestion_Pharmacie\Exe\Sorties_Stock.fic
